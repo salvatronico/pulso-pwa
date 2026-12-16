@@ -1,0 +1,16 @@
+{
+  "apphosting": {
+    "backendId": "pulso-pwa",
+    "rootDir": "/",
+    "ignore": [
+      "node_modules",
+      ".git",
+      ".next",
+      "data",
+      ".env",
+      ".env.local",
+      "firebase-debug.log",
+      "firebase-debug.*.log"
+    ]
+  }
+}
